@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Welcome to Free Methodist Church Rwanda</h1>
+            <p class="lead mb-5">A community of believers committed to following Jesus and serving Rwanda</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-primary btn-lg px-4">Watch Live</a>
+                <a href="#" class="btn btn-outline-light btn-lg px-4">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <a href="#" class="card h-100 text-decoration-none text-dark text-center p-4 hover-shadow">
+                        <div class="card-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h5>Events</h5>
+                        <p class="text-muted">Upcoming church events and activities</p>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#" class="card h-100 text-decoration-none text-dark text-center p-4 hover-shadow">
+                        <div class="card-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h5>Sermons</h5>
+                        <p class="text-muted">Watch or listen to recent messages</p>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#" class="card h-100 text-decoration-none text-dark text-center p-4 hover-shadow">
+                        <div class="card-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h5>Give Online</h5>
+                        <p class="text-muted">Support the ministry financially</p>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#" class="card h-100 text-decoration-none text-dark text-center p-4 hover-shadow">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5>Connect</h5>
+                        <p class="text-muted">Join a small group or ministry</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="fw-bold mb-4">Our Mission & Vision</h2>
+                    <p class="lead">To make disciples of Jesus Christ who worship passionately, love extravagantly, and witness boldly.</p>
+                    <p>We are a community of believers committed to following Jesus and serving Rwanda through spiritual growth, community development, and compassionate outreach.</p>
+                    <a href="#" class="btn btn-outline-primary mt-3">Learn More About Us</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40" alt="Church community" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <h2 class="fw-bold mb-0">Upcoming Events</h2>
+                <a href="#" class="btn btn-outline-primary">View All Events</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4" class="card-img-top" alt="Event image">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Sunday Service</span>
+                            <h5 class="card-title">Sunday Worship Service</h5>
+                            <p class="card-text"><i class="far fa-calendar-alt me-2"></i>Every Sunday at 9:00 AM</p>
+                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i>Main Sanctuary</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620" class="card-img-top" alt="Event image">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Bible Study</span>
+                            <h5 class="card-title">Midweek Bible Study</h5>
+                            <p class="card-text"><i class="far fa-calendar-alt me-2"></i>Wednesday at 6:00 PM</p>
+                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i>Fellowship Hall</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b" class="card-img-top" alt="Event image">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Special Event</span>
+                            <h5 class="card-title">Youth Conference</h5>
+                            <p class="card-text"><i class="far fa-calendar-alt me-2"></i>June 15-17, 2023</p>
+                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i>Church Grounds</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Sermons -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <h2 class="fw-bold mb-0">Recent Sermons</h2>
+                <a href="#" class="btn btn-outline-primary">View All Sermons</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">The Power of Faith</h5>
+                            <p class="card-text text-muted">Pastor John Smith | June 4, 2023</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="badge bg-light text-dark me-2"><i class="fas fa-eye me-1"></i> 245</span>
+                                    <span class="badge bg-light text-dark"><i class="fas fa-comment me-1"></i> 12</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Watch Full</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Living in Grace</h5>
+                            <p class="card-text text-muted">Pastor Jane Doe | May 28, 2023</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="badge bg-light text-dark me-2"><i class="fas fa-eye me-1"></i> 189</span>
+                                    <span class="badge bg-light text-dark"><i class="fas fa-comment me-1"></i> 8</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Watch Full</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">The Heart of Worship</h5>
+                            <p class="card-text text-muted">Pastor John Smith | May 21, 2023</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="badge bg-light text-dark me-2"><i class="fas fa-eye me-1"></i> 210</span>
+                                    <span class="badge bg-light text-dark"><i class="fas fa-comment me-1"></i> 15</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Watch Full</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Join Our Community</h2>
+            <p class="lead mb-5">Become part of our growing family and experience God's love in action</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-light btn-lg px-4">Register Now</a>
+                <a href="#" class="btn btn-outline-light btn-lg px-4">Contact Us</a>
+            </div>
+        </div>
+    </section>
+{% endblock %}
